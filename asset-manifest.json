@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/mini_game/static/css/main.99080168.css",
+    "main.js": "/mini_game/static/js/main.0bcf49ff.js",
+    "index.html": "/mini_game/index.html",
+    "main.99080168.css.map": "/mini_game/static/css/main.99080168.css.map",
+    "main.0bcf49ff.js.map": "/mini_game/static/js/main.0bcf49ff.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.99080168.css",
+    "static/js/main.0bcf49ff.js"
+  ]
+}
